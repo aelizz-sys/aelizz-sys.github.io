@@ -1,0 +1,16 @@
+/* MEDIA QUERIES */
+@media (max-width: 768px) {
+    .hero, .about, .contact {
+        padding: 2 rem 1rem;
+    }
+}
+
+@media (max-width: 450px) {
+    .hero, .about, .contact {
+        padding: 1rem;
+    }
+    
+    .about p, .contact p {
+        font-size: 0.9rem;
+    }
+}
