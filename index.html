@@ -28,10 +28,23 @@
     <!-- LINK CSS STYLESHEET -->
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-    <header>
-        <div class="logo">
 
+<body>
+
+    <header class="site-header">
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/logo.png" alt="Abygail Elizondo home" width="200" height="32">
+            </a>
+
+            <!-- Hamburger Menu Homepage-->
+             <input type="checkbox" id="menu-toggle" aria-label="Menu">
+             <label for="menu-toggle" class="hamburger" aria-hidden="true">
+                <span>About Me</span>
+                <span>Works</span>
+                <span>Contact</span>
+
+            </label>
         </div>
         <nav>
             <li><a href="#hero">Hero</a></li>
