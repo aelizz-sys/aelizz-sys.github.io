@@ -1,3 +1,67 @@
+:root {
+    --color-background: #F1FFE7;
+    --color-dark: #5B2333;
+    --color-text: #19323C;
+    --color-muted: #89937C;
+    --color-surface: #C1A5A9;
+    --color-success:#1f9d55;
+    --color-error: #ff3b5c;
+    --font-display: 'Cherry Swash', 'Arial Black', 'sans-serif';
+    --font-body: 'Livvic', Arial, sans-serif;
+    --font-base: 1rem;
+    --radius: 18px;
+    --leading-normal: 1.5;
+    --leading-tight: 1.25;
+    --radius-pill: 999px;
+    --border: 3px solid #111111;
+    --max-width: 1100px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: var(--font-base);
+    line-height: var(--leading-normal);
+    color: var(--color-text);
+    background-color: var(--color-background);
+}
+
+h1,h2,h3 {
+    font-family: var(--font-display);
+    line-height: var(--leading-tight);
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    display: block;
+    max-width: auto;
+    height: auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* MEDIA QUERIES */
 @media (max-width: 768px) {
     .hero, .about, .contact {
