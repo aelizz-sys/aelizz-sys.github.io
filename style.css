@@ -50,14 +50,31 @@ img {
 /* HOME PAGE - HEADER START */
 .site-header {
     position: sticky;
-    margin: 0 auto 2.5rem auto;
-    text-align: center;
+    top: 0;
+    z-index: 1000;
     color: var(--color-dark);
+    border-bottom: var(--border);
 }
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    flex-wrap: wrap;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 1.50rem;
+    padding: 0 1rem;
+    flex-direction: row;
+}
+
 
 .logo {
     font-family: 'Cherry Swash', 'Arial Black', sans-serif;
-    font-size: 1rem;
+    font-size: 1.75rem;
     font-weight: 600;
     color: var(--color-dark);
     text-decoration: none;
@@ -73,6 +90,7 @@ img {
     display: none;
 }
 
+/* Hamburger Menu Styles */
 .hamburger {
     display: flex;
     flex-direction: column;
@@ -86,9 +104,26 @@ img {
     display: block;
     width: 26px;
     height: 3px;
-    background-color: var(--color-surface);
+    background-color: var(--color-dark);
     transition: transform .3s ease;
 }
+
+.menu-toggle:checked ~ .nav-menu {
+    display: flex;
+}
+
+.menu-toggle:checked ~ .hamburger span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.menu-toggle:checked ~ .hamburger span:nth-child(2) {
+    transform: scale(0);
+}
+
+.menu-toggle:checked ~ .hamburger span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+/* HAMBURGER MENU STYLES END */
 
 .section {
     padding: auto 0;
