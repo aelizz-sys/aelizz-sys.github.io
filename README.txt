@@ -1,5 +1,10 @@
-Your live url, whcih option you chose, fonts, colors used
-image credits, and your final lighthouse scores
+Your live url, 
+Which option you chose: Landing page portfolio displaying three exemplary case studies.
+Fonts: Cherry Swash (Sans) & Livvic (Sans Serif)
+Colors: #5B2333 (wine plum), #748067 (dusty olive), #C1A5A9 (lilac ash), #F1FFE7 (honeydew), #19323C (jet black)
+Image credits:
+Inital lighthouse scores:
+Final lighthouse scores
 
 git init
 git add .
