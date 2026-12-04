@@ -14,7 +14,7 @@
     --leading-tight: 1.25;
     --radius-pill: 999px;
     --border: 3px solid #111111;
-    --max-width: 1100px;
+    --max-width: 1000px;
 }
 
 * {
@@ -46,7 +46,48 @@ img {
     height: auto;
 }
 
+/* HOME PAGE - HEADER START */
+.site-header {
+    position: sticky;
+    margin: 0 auto 2.5rem auto;
+    text-align: center;
+    color: var(--color-dark);
+}
 
+.logo {
+    font-family: 'Cherry Swash', 'Arial Black', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-dark);
+    text-decoration: none;
+}
+
+.container {
+    width: 90%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 0.7rem 0.6rem;
+    border: 3px solid var(--border);
+    border-radius: 12px;
+}
+
+.hamburger span {
+    display: block;
+    width: 26px;
+    height: 3px;
+    background-color: var(--color-primary);
+    transition: transform .3s ease;
+}
 
 
 
