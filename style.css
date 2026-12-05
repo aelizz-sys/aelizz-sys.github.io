@@ -47,36 +47,41 @@ img {
     height: auto;
 }
 
-/* HOME PAGE - HEADER START */
+/* HOME PAGE - SITE-HEADER START */
 .site-header {
     position: sticky;
     top: 0;
     z-index: 1000;
     color: var(--color-dark);
     border-bottom: var(--border);
+    background-color: var(--color-dark);
 }
 
-.navbar {
+.navbar-container {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 1rem 2rem;
-    flex-wrap: wrap;
 }
 
 .nav-menu {
-    display: flex;
-    gap: 1.50rem;
-    padding: 0 1rem;
-    flex-direction: row;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    display: none;
+    background-color: var(--color-dark);
+    gap: 0.5rem;
+    padding: 1rem 1.25rem;
+    flex-direction: column;
+    border: 3px solid var(--color-border);
+    border-radius: 15px;
 }
-
 
 .logo {
     font-family: 'Cherry Swash', 'Arial Black', sans-serif;
     font-size: 1.75rem;
     font-weight: 600;
-    color: var(--color-dark);
+    color: var(--color-background);
     text-decoration: none;
 }
 
@@ -88,6 +93,20 @@ img {
 
 .menu-toggle {
     display: none;
+}
+
+.nav-link {
+    display: inline-block;
+    padding: 0.4rem 0;
+    color: var(--color-background);
+    text-decoration: none;
+}
+
+.nav-link-cta {
+    padding: 0.4rem 1rem;
+    background-color: var(--color-text);
+    border: 3px solid var(--color-border);
+    border-radius: 999px;
 }
 
 /* Hamburger Menu Styles */
@@ -104,7 +123,7 @@ img {
     display: block;
     width: 26px;
     height: 3px;
-    background-color: var(--color-dark);
+    background-color: var(--color-background);
     transition: transform .3s ease;
 }
 
