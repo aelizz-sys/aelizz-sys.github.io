@@ -162,10 +162,23 @@ img {
     color: var(--color-dark);
 }
 
+/* HOME PAGE - HERO SECTION START */
+.home {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    min-height: 100vh;  
+    padding: 2rem 1.5rem;
+    background-color: var(--color-background);
+}
 
-
-
-
+.home-image {
+    max-width: 700px;
+    margin: 2rem auto 0; 
+    display: block;
+    height: auto;
+    margin: 0 auto;
+}
 
 
 
