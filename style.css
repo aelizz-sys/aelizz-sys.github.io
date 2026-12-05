@@ -10,8 +10,8 @@
     --font-body: 'Livvic', Arial, sans-serif;
     --font-base: 1rem;
     --radius: 18px;
-    --leading-normal: 1.5;
-    --leading-tight: 1.25;
+    --leading-normal: 2.5rem;
+    --leading-tight: 2;
     --radius-pill: 999px;
     --border: 3px solid #111111;
     --max-width: 1000px;
@@ -178,6 +178,52 @@ img {
     display: block;
     height: auto;
     margin: 0 auto;
+}
+
+.home-title{
+    font-size: 1.25rem;
+    margin-left: 1rem;
+    padding: 0.5rem 0;
+    align-items: flex-end;
+}
+/* HOME PAGE - HERO SECTION END */
+
+/* ABOUT SECTION START */
+.about {
+    padding: 2rem 1.5rem;
+    background-color: var(--color-dark);
+}
+
+.about-section {
+    display: flex;
+    flex-direction: row;
+    margin-left: auto;
+    gap: 2rem;
+    padding: 4rem 2em;
+    background-color: var(--color-dark);
+    color: var(--color-background);
+    line-height: var(--leading-normal);
+}
+
+.about-image {
+    display: grid;
+    grid-template-rows: 1fr;
+    gap: 2rem;
+    max-width: 700px;
+    margin: 0 auto 3rem;
+    position: relative;
+    background-color: var(--color-background);
+}
+
+.img-container {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.about-title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
 }
 
 
