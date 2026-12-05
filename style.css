@@ -180,11 +180,11 @@ img {
     margin: 0 auto;
 }
 
-.home-title{
+.home-title {
     font-size: 1.25rem;
     margin-left: 1rem;
     padding: 0.5rem 0;
-    align-items: flex-end;
+    align-items: end;
 }
 /* HOME PAGE - HERO SECTION END */
 
@@ -225,7 +225,9 @@ img {
     font-size: 2rem;
     margin-bottom: 1rem;
 }
+/* ABOUT SECTION END */
 
+/*GRAPHIC DESIGN SECTION START*/
 
 
 
