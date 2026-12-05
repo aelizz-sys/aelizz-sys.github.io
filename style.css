@@ -184,7 +184,6 @@ img {
     font-size: 1.25rem;
     margin-left: 1rem;
     padding: 0.5rem 0;
-    align-items: end;
 }
 /* HOME PAGE - HERO SECTION END */
 
@@ -228,9 +227,59 @@ img {
 /* ABOUT SECTION END */
 
 /*GRAPHIC DESIGN SECTION START*/
+.projects {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    min-height: 100vh;  
+    padding: 2rem 1.5rem;
+    background-color: var(--color-background);
+}
 
+.projects-title {
+    font-size: 7rem;
+    padding: 2rem;
+    text-align: center;
+    height: 100vh;
+    line-height: 8rem;
+}
 
+.projects-header {
+    display: flex;
+    text-align: center;
+    margin: auto;
+}
 
+.design-img {
+    display: grid;
+    grid-template-rows: 1fr;
+    padding: 2rem 1.5rem;
+    max-width: 700px;
+    margin: 0 auto 3rem;
+    position: relative;
+    background-color: var(--color-background);
+}
+
+.design {
+    padding: 2rem 1.5rem;
+    background-color: var(--color-dark);
+}
+
+.design-header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+    padding: 4rem 2em;
+    color: var(--color-background);
+    line-height: var(--leading-normal);
+}
+
+.img-container {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
 
 
 
