@@ -250,6 +250,12 @@ img {
     margin: auto;
 }
 
+.projects-line-img {
+    max-width: 700px;
+    object-fit: cover;
+    display: flex;
+}
+
 .design-img {
     display: grid;
     grid-template-rows: 1fr;
@@ -258,6 +264,7 @@ img {
     margin: 0 auto 3rem;
     position: relative;
     background-color: var(--color-background);
+    height: auto;
 }
 
 .design {
@@ -280,6 +287,13 @@ img {
     align-items: center;
     gap: 2rem;
 }
+
+.design-title {
+    font-size: 2rem;
+    margin-left: 1rem;
+    padding: 0.5rem 0;
+}
+/* GRAPHIC DESIGN SECTION END /*
 
 
 
