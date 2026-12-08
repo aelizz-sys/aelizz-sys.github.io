@@ -293,12 +293,45 @@ img {
     margin-left: 1rem;
     padding: 0.5rem 0;
 }
-/* GRAPHIC DESIGN SECTION END /*
+/* GRAPHIC DESIGN SECTION END */
 
+/* PHOTOGRAPHY SECTION START*/
+.photography {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    min-height: 100vh;  
+    padding: 2rem 1.5rem;
+    background-color: var(--color-background);
+}
 
+.photography-title {
+    font-size: 7rem;
+    padding: 2rem;
+    text-align: center;
+    height: 100vh;
+    line-height: 8rem;
+}
 
+.photography-header {
+    display: flex;
+    text-align: center;
+    margin: auto;
+}
 
+.photography-line-img {
+    max-width: 700px;
+    object-fit: cover;
+    display: flex;
+}
 
+.photography-subtitle {
+    display: flex;
+    grid-column: auto;
+    position: relative;
+    flex-direction: column;
+
+}
 
 /* MEDIA QUERIES */
 @media (max-width: 768px) {
