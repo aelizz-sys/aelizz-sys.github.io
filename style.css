@@ -4,6 +4,7 @@
     --color-text: #19323C;
     --color-muted: #89937C;
     --color-surface: #C1A5A9;
+    --color-black: #111111;
     --color-success:#1f9d55;
     --color-error: #ff3b5c;
     --font-display: 'Cherry Swash', 'Arial Black', 'sans-serif';
@@ -483,13 +484,13 @@ img {
 /*FOOTER START */
 .site-footer {
     padding: 4rem 1.5rem 2rem;
-    color: var(--color-text);
+    color: var(--color-black);
     background-color: var(--color-muted);
 }
 
 .footer-header {
     font-size: 1.25rem;
-    color: var(--color-text);
+    color: var(--color-black);
     margin-bottom: 0.6rem;
 }
 
@@ -498,24 +499,60 @@ img {
 }
 
 .footer-link {
-    color: var(--color-dark);
+    color: var(--color-black);
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
 }
 
 /* MEDIA QUERIES */
 @media (max-width: 768px) {
-    .hero, .about, .contact {
+    .home, .about, .contact {
         padding: 2 rem 1rem;
+        grid-template-columns: 1fr;
+        grid-template-areas: "header" "sidebar" "content" "footer";
+    }
+    .navbar-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: .5rem;
+        object-fit: fill;
+    }
+    .about-section {
+
     }
 }
+ */
 
-@media (max-width: 450px) {
+@media (max-width: 480px) {
     .hero, .about, .contact {
         padding: 1rem;
     }
     
     .about p, .contact p {
         font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 350px) {
+    .home, .about, .contact {
+        padding: 2 rem 1rem;
+        grid-template-columns: 1fr;
+        grid-template-areas: "header" "sidebar" "content" "footer";
+        flex-direction: column;
+        @media (min-width: 576px) and (max-width: 767.98px){
+        	
+            
+        }
+    }
+    .navbar-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: .5rem;
+        object-fit: fill;
+    }
+    .about-section {
+
     }
 }
